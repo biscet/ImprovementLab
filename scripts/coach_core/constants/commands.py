@@ -13,6 +13,9 @@ COMMANDS = {
     "tokenize-inputs": "tokenize_inputs",
     "run": "run",
     "benchmark": "benchmark",
+    "train-output-head": "train_output_head",
+    "verify-gguf-merge": "verify_gguf_merge",
+    "benchmark-export": "benchmark_export",
     "status": "status",
     "privacy-check": "privacy_check",
 }
