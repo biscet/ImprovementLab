@@ -13,7 +13,6 @@
   "gradient_accumulation_steps": 4,
   "learning_rate": 2e-05,
   "lora_rank": 8,
-  "publisher": "biscet",
   "publish_name": "Whittle-Vision-Qwen3.5-4B",
   "max_tokens": 4096,
   "max_new_tokens": 256

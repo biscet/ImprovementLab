@@ -2,11 +2,11 @@
 
 ## English
 
-The public repository is [biscet/ModelImprovementLab](https://github.com/biscet/ModelImprovementLab).
+The public repository is [Model Improvement Lab](https://github.com/biscet/Model-Improvement-Lab).
 Version 1.0.0 starts this source repository's history independently of model
 weights and dataset versions.
 
-- `main` contains Model Improvement Lab v3.0.0.
+- `main` contains ongoing development. Tag `v3.0.0` pins the released version.
 - The `v2.0.1`, `v2.0.0` and `v1.0.0` branches preserve earlier releases.
 
 Before the next release, update VERSION and CHANGELOG and review the intended
@@ -16,7 +16,7 @@ branch from its commit and publish the snapshot alongside `main`.
 
 ```bash
 git switch main
-git branch v3.0.0 main
+git branch v3.0.0 'refs/tags/v3.0.0^{commit}'
 python3 -m unittest discover -s tests -v
 python3 coach.py privacy-check
 git status --short
@@ -31,10 +31,10 @@ release snapshot.
 
 ## Русский
 
-Публичный репозиторий — [biscet/ModelImprovementLab](https://github.com/biscet/ModelImprovementLab).
+Публичный репозиторий — [Model Improvement Lab](https://github.com/biscet/Model-Improvement-Lab).
 Версия 1.0.0 начинает историю исходников независимо от версий весов и датасетов.
 
-- В `main` опубликована версия Model Improvement Lab v3.0.0.
+- Разработка идёт в `main`. Тег `v3.0.0` фиксирует опубликованную версию.
 - Предыдущие выпуски сохранены в ветках `v2.0.1`, `v2.0.0` и `v1.0.0`.
 
 Перед выпуском обновите VERSION и CHANGELOG, проверьте состав изменений,

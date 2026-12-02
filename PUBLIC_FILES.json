@@ -25,12 +25,12 @@
       "sha256": "04d964e84ff271374bc74b60d21f00273ba229eb4b628cac9606f6bba6dde1ef"
     },
     "README.md": {
-      "bytes": 8710,
-      "sha256": "47dfef7850cc89c14781c7fa4bc4214441c6379227020b183db8b111564f0447"
+      "bytes": 8877,
+      "sha256": "dd5a64e549fbf066314973abb9e14d23887b03b6d48bc42b10412a8442b4c59d"
     },
     "README.ru.md": {
-      "bytes": 11702,
-      "sha256": "17a903665ba8c7c5f2401f4af0a9e525d59b0940d385c6bb87515f268ec33d19"
+      "bytes": 11960,
+      "sha256": "adbc0d93bc4081136f073066ed0e1bfe37657fafef74c97a01105a0e6417b4c7"
     },
     "VERSION": {
       "bytes": 6,
@@ -93,8 +93,8 @@
       "sha256": "b562a83d17bdb33fc0f12e8507867f1dcf4afcf38d5a4254b7b2fb42076a32c2"
     },
     "configs/audio.example.json": {
-      "bytes": 531,
-      "sha256": "3eebf8c4851d04f5c90e620bb26c63823b0c0676c9e7544b8abf0f5c2611f6cb"
+      "bytes": 506,
+      "sha256": "8c8589b68a0bb08e08f641c576d9651e1d2b2f3d7df55ebe6eb6a8727ae8dd65"
     },
     "configs/example.json": {
       "bytes": 2236,
@@ -105,16 +105,16 @@
       "sha256": "bb747084db1fdfe8dfdbb14b0d58e272e47cc3ec063b26e66e27c749c4e89b97"
     },
     "configs/music.example.json": {
-      "bytes": 923,
-      "sha256": "ae45d1933906ebdab4db335d5d5c2fa227c01fc6374a929623efbb0b565b2fae"
+      "bytes": 898,
+      "sha256": "2857a15963e3b3ea0f94519efc8f0edd45d4c6c2b8ed68e23db8e539f0e3651a"
     },
     "configs/speech.example.json": {
-      "bytes": 527,
-      "sha256": "01f27121889cb8618c4793f8c7b065ea477bad1f88ea0f67d2f6befae5f76380"
+      "bytes": 502,
+      "sha256": "22da2bbce3ddabdfc41bf032ede2c4dd8e8733b0365258cb0b12c739d587694e"
     },
     "configs/vision.example.json": {
-      "bytes": 523,
-      "sha256": "9b786c8a0c9f1ac7b0f5a3a95550914f5a2eb88d25501b8f731dfb729b7c8cba"
+      "bytes": 498,
+      "sha256": "9bb2f286c9532aa5902a5c33269f637f89fe6f8a39ec53d129d7979a43fd68d0"
     },
     "docs/architecture.ru.md": {
       "bytes": 11313,
@@ -137,12 +137,12 @@
       "sha256": "a2f7010f4e8026ab114900da7c245a4f2f748da287fc395aaa0d7f5be001d2ea"
     },
     "docs/multimodal.md": {
-      "bytes": 6801,
-      "sha256": "17a20035cb3a154b574ae7e25439f0ef908881569fd96a434d5db4c1eafa32c1"
+      "bytes": 7008,
+      "sha256": "0ceaf1f5f442dd27e9c94e19e0ccbee40f336634eb64e11574e515cec8f96551"
     },
     "docs/releases.md": {
-      "bytes": 2405,
-      "sha256": "c7b63c07d2e9fdbe9b31555ef21545c215bb60dc3cf340f4865aa9276f6db680"
+      "bytes": 2494,
+      "sha256": "7253e8c3f6682a34814160e6f8e4cc0794d661cffa2ab8a03ad8c32edb6cb4da"
     },
     "examples/huggingface-datasets.json": {
       "bytes": 798,
@@ -401,8 +401,8 @@
       "sha256": "98ba17479f56d186bcc87b138a3bb315b33cd11045ad77f659d319c2fea405ab"
     },
     "scripts/multimodal/artifacts.py": {
-      "bytes": 4895,
-      "sha256": "86076968e84665953690635edce5142498a5750a8e99ca7e8eb9f6cd01a8d8b3"
+      "bytes": 5015,
+      "sha256": "5545792df8e3d8ba075b42def36eeb62aae26a72c03e28049789fb9f7d2c68fd"
     },
     "scripts/multimodal/configuration.py": {
       "bytes": 3957,
@@ -599,6 +599,10 @@
     "tests/test_output_head.py": {
       "bytes": 4636,
       "sha256": "57260d4f867e9e9b2569f75e088c15c08f75498d58f9e037dde4bda616ad27ae"
+    },
+    "tests/test_package_attribution.py": {
+      "bytes": 2669,
+      "sha256": "2c15ce67564962ce8017724f2bb5ec664516f3fedc8175edefdfa9ceaf83c873"
     },
     "tests/test_pipeline.py": {
       "bytes": 9012,

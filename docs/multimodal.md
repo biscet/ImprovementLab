@@ -12,7 +12,7 @@ The recipes use pinned upstream checkpoints and local media files.
 | `configs/music.example.json` | Free-form music descriptions | Music Flamingo LoRA on attention query/value projections | `audio`, `prompt`, `text` |
 
 Copy a recipe to a `.local.json` file. Paths resolve relative to that file.
-Set `model_dir`, `dataset`, `run_dir`, and the intended publisher/model name.
+Set `model_dir`, `dataset`, `run_dir` and `publish_name`. To credit the person or organization packaging the model, set `publisher` in your local recipe. With that field omitted, the package records the source model, revision and original notices and leaves the publisher unspecified.
 Training and inference use Transformers checkpoints. The Qwen3-ASR recipe uses
 Qwen's native Transformers conversion, with the `-hf` suffix.
 

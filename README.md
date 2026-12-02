@@ -1,6 +1,6 @@
 # Model Improvement Lab
 
-Version 3.0.0. [Russian instructions](README.ru.md).
+The latest tagged release is 3.0.0. [Russian instructions](README.ru.md).
 
 > [!NOTE]
 > **Experimental community release.** This release is intended for research
@@ -9,7 +9,7 @@ Version 3.0.0. [Russian instructions](README.ru.md).
 Model Improvement Lab is a local research toolkit for running, fine-tuning and
 packaging vision, speech, music and draft models. It includes pretrained-model
 inference, bounded fine-tuning and Hugging Face package preparation, alongside
-DFlash2 with D-PACE, offline EAGLE-3 and GGUF feature capture.
+DFlash2 with D-PACE, offline EAGLE-3 and GGUF feature capture. The current branch also trains GLM output-head adapters and exports benchmark measurements for OboroLabs.
 
 GPU training requires a compatible model, capture runtime, and recipe. The
 bundled recipes run on Linux with CUDA. The offline demo, status command and
@@ -171,7 +171,7 @@ response quality. The candidate is not installed into an inference service.
 The architecture is documented in the
 [Russian architecture guide](docs/architecture.ru.md).
 
-`main` contains v3.0.0. The `v2.0.1`, `v2.0.0` and `v1.0.0` branches preserve earlier releases.
+Development continues on `main`. Tag `v3.0.0` pins the release. The `v2.0.1`, `v2.0.0` and `v1.0.0` branches preserve earlier releases.
 See the [changelog](CHANGELOG.md) and [release steps](docs/releases.md).
 
 Original utilities use Apache-2.0. The upstream DFlash model implementation uses
