@@ -48,7 +48,10 @@ def package(cfg, output, trained=False):
             atomic_json(adapter_path, adapter)
         tag = {'vision': 'image-text-to-text', 'speech': 'automatic-speech-recognition',
                'audio': 'feature-extraction', 'music': 'audio-text-to-text'}[cfg['task']]
-        provenance = {'publisher': cfg.get('publisher', 'biscet'), 'base_model': cfg['model'],
+        publisher = cfg.get('publisher') or None
+        card_credit = f'Prepared by {publisher}. ' if publisher else ''
+        package_credit = f'Packaged by {publisher}' if publisher else 'Packaged'
+        provenance = {'publisher': publisher, 'base_model': cfg['model'],
                       'revision': cfg['revision'], 'license': cfg['license'],
                       'fine_tuned': trained, 'training': summary}
         atomic_json(staging / 'PROVENANCE.json', provenance)
@@ -71,7 +74,7 @@ tags:
 
 {status}
 
-Prepared by {cfg.get('publisher', 'biscet')}. Original model authors retain attribution.
+{card_credit}Original model authors retain attribution.
 The source checkpoint is `{cfg['model']}` at revision `{cfg['revision']}`.
 Original documentation is included in UPSTREAM_README.md.
 {cfg.get('license_note', '')}
@@ -88,7 +91,7 @@ improvement require evaluation on representative held-out examples.
 """
         (staging / 'README.md').write_text(card)
         (staging / 'NOTICE').write_text(
-            f"Packaged by {cfg.get('publisher', 'biscet')} using Model Improvement Lab.\n"
+            f"{package_credit} using Model Improvement Lab.\n"
             f"Original model: {cfg['model']}\nRevision: {cfg['revision']}\n"
             "See UPSTREAM_README.md and the included license documents for attribution and terms.\n"
         )
