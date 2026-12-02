@@ -1,35 +1,70 @@
 # Model Improvement Lab
 
-The latest tagged release is 3.0.0. [Russian instructions](README.ru.md).
+[Русская версия](README.ru.md)
 
-> [!NOTE]
-> **Experimental community release.** This release is intended for research
-> and hands-on experiments with model fine-tuning and speculative decoding.
+Model Improvement Lab trains and evaluates model adaptations locally. Its music
+retrieval trainer learns what makes recordings similar for one task, such as
+melody, genre or drum sound. The lab also fine-tunes vision, speech and music
+captioning models, trains LLM drafts and GLM output heads, and exports benchmark
+measurements to OboroLabs.
 
-Model Improvement Lab is a local research toolkit for running, fine-tuning and
-packaging vision, speech, music and draft models. It includes pretrained-model
-inference, bounded fine-tuning and Hugging Face package preparation, alongside
-DFlash2 with D-PACE, offline EAGLE-3 and GGUF feature capture. The current branch also trains GLM output-head adapters and exports benchmark measurements for OboroLabs.
+| Task | Entry point |
+| --- | --- |
+| Train music similarity or CLAP/MERT rank fusion | `coach.py music train` |
+| Run a pretrained model, train an adapter, resume or prepare a Hugging Face package | `coach.py multimodal` |
+| Capture features and train DFlash2/D-PACE or offline EAGLE-3 drafts | `coach.py run`, `coach.py eagle3` |
+| Fit a GLM output head and verify a merged GGUF | `coach.py train-output-head`, `coach.py verify-gguf-merge` |
+| Compare serving runs and export measurements | `coach.py benchmark`, `coach.py benchmark-export` |
 
-GPU training requires a compatible model, capture runtime, and recipe. The
-bundled recipes run on Linux with CUDA. The offline demo, status command and
-most tests also work on macOS.
+## Train a music retrieval head
 
-## What is included
+With Python 3.10+ and NumPy, the following commands run on CPU. The example
+creates synthetic embeddings with a known similarity rule and fits a head on
+24 training triplets. It selects among candidates on eight validation triplets.
+Use a new directory for the example and a new filename for the head.
 
-- Vision, speech transcription, free-form music descriptions and audio/text embeddings.
-- Multimodal fine-tuning with resume and provenance-aware Hugging Face packaging.
-- Capture and token-count tools for a compatible llama.cpp fork.
-- A full draft trainer with checkpoint, optimizer, scaler and RNG recovery.
-- Uniform and D-PACE training objectives for DFlash2.
-- Offline EAGLE-3 capture, training and GGUF export with a V100 recipe.
-- A controller that processes feature files in bounded shards.
-- DeepSeek review, decision history and learning-rate changes.
-- A benchmark for no-draft, parent draft and candidate draft.
-- Tests, synthetic demo inputs and public dataset examples.
+```bash
+python3 -m pip install -r requirements-music.txt
+python3 examples/music_fixture.py ../music-example
+python3 coach.py music train --dataset ../music-example --profile custom \
+  --axis melody --output ../melody.json
+```
 
-No model weights, private datasets, training logs or credentials are included.
-The browser dashboard is not implemented in this version.
+With Python 3.11+ and the OboroLabs `music` extra, score the remaining eight test
+triplets with `oborolabs music-test ../music-example --profile custom --axis melody --weights ../melody.json`.
+[OboroLabs](https://github.com/OboroAI/OboroLabs)
+
+For the Oboro SBS-Music-Training collection, point `SBS` at the local data
+directory containing `items.jsonl`, `triplets.jsonl`, `profiles/` and
+`encoder_bank/`. The feature banks and manifests are separate inputs.
+This example credits the publisher of the fitted head as `biscet`. Supply your
+own public credit when publishing your run. Omitting `--publisher` leaves it unset.
+
+```bash
+python3 coach.py music train --dataset "$SBS" --profile mert --axis genre \
+  --publisher biscet --output ../mert-genre.json
+oborolabs music-test "$SBS" --profile mert --axis genre --weights ../mert-genre.json
+```
+
+| SBS profile | Training inputs and output |
+| --- | --- |
+| `mert`, `mert-mixed`, `clap`, `music-clap` | Core triplets and frozen embeddings. Each run fits nonnegative weights on squared coordinate distances for one axis. |
+| `muq` | The Meertens Field extension contains a MuQ bank and labeled melody triplets. Use `--axis melody` with the same dataset root. |
+| `hybrid` | Ranked candidate lists from CLAP and MERT. The trainer learns their reciprocal-rank fusion weights for the selected axis. |
+
+Training updates only the retrieval weights. Validation chooses the head or
+rank mixture. OboroLabs compares the exported result with its baseline on test.
+Head JSONs record source hashes, encoder identity for single-bank profiles, the
+selection result and dataset credit. [Training protocol](https://github.com/biscet/ML-Docs/blob/main/docs/music/retrieval-training.md)
+
+For your own embeddings, use the `custom` profile and the layout produced by
+the example. Store unique string `ids` and a finite `vectors` matrix in
+`encoder_bank/custom.npz`. Each item in `items.jsonl` needs `id` and `split`.
+A triplet needs `anchor`, `positive`, `negative`, `axis` and `split`, with three
+different IDs from the same split. Use `train`, `validation` and `test`.
+For `overall`, include a stable `comparison_id` for each listener judgment.
+Set `profile`, `id`, `revision`, `dimension` and optional `dataset_credit` in
+`profiles/custom.json`. [Runnable example](examples/music_fixture.py)
 
 ## Try the offline demo
 

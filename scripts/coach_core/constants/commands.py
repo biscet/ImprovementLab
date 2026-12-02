@@ -4,6 +4,7 @@ COMMANDS = {
     "launch": "launch",
     "train-shard": "train_shard",
     "eagle3": "eagle3",
+    "music": "music",
     "multimodal": "multimodal",
     "demo": "demo",
     "prepare": "prepare",

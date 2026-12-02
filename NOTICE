@@ -29,3 +29,8 @@ Downloaded companion checkpoints retain their upstream licenses. Qwen3.5,
 Qwen3-ASR and CLAP recipes reference Apache-2.0 models; Music Flamingo uses
 NVIDIA OneWay Noncommercial terms, restricted to academic, non-commercial use.
 No companion model weights are distributed in this source repository.
+
+Oboro prepared the SBS-Music-Training collection, splits and music retrieval
+training protocols. Model Improvement Lab implements the corresponding CPU
+trainers. Model and collection authors retain credit under their respective
+terms. Each SBS recording has its own source attribution.
