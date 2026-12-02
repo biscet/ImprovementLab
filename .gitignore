@@ -47,3 +47,5 @@ download-parts/
 *.mp4
 *.bin
 *.ckpt
+# Local music embedding banks
+*.npz

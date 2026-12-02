@@ -9,28 +9,28 @@
       "sha256": "a77d01a26c9a7d50e0ee62c555c008d7532b4bcb75e569f8e94c9962080707ee"
     },
     ".gitignore": {
-      "bytes": 428,
-      "sha256": "9735d1e2bc814d0c60206c835fdec65edcb50d932d9b1bf4ed199b6cf58ad923"
+      "bytes": 464,
+      "sha256": "e53b9369051e703223b575a2269304991dccafbe196574fa49f0830a6ce41627"
     },
     "CHANGELOG.md": {
-      "bytes": 2656,
-      "sha256": "ce1c0c32fdb6ddf7ff75999aff174c5b1954465eb17f5ddbdf00910ff6dca02d"
+      "bytes": 2833,
+      "sha256": "b14e3bb07e84f60a2c2e467749a6abaaf50f0768ed6c9c0b923420181b90deb8"
     },
     "LICENSE": {
       "bytes": 11358,
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
     },
     "NOTICE": {
-      "bytes": 1717,
-      "sha256": "04d964e84ff271374bc74b60d21f00273ba229eb4b628cac9606f6bba6dde1ef"
+      "bytes": 2004,
+      "sha256": "bce4f122c8653e68fa4e5c26887f0b5c6dab0f99ecea4c89b1fa4629534f86a3"
     },
     "README.md": {
-      "bytes": 8877,
-      "sha256": "dd5a64e549fbf066314973abb9e14d23887b03b6d48bc42b10412a8442b4c59d"
+      "bytes": 11028,
+      "sha256": "9ac039a76704003e04eb5b05aae8dd81e21d015940c18eb4657cef3ce5523664"
     },
     "README.ru.md": {
-      "bytes": 11960,
-      "sha256": "adbc0d93bc4081136f073066ed0e1bfe37657fafef74c97a01105a0e6417b4c7"
+      "bytes": 14807,
+      "sha256": "9ef7bd0f9f6beac907a213fa6a4eb20d67cd13cc5ba655a18e9becdb472f6ed6"
     },
     "VERSION": {
       "bytes": 6,
@@ -89,8 +89,8 @@
       "sha256": "e4e72ea4e38b92bcd3fd19054ed8d0098dcde3c72bb1ee3a49675deba4c0934f"
     },
     "coach.py": {
-      "bytes": 807,
-      "sha256": "b562a83d17bdb33fc0f12e8507867f1dcf4afcf38d5a4254b7b2fb42076a32c2"
+      "bytes": 816,
+      "sha256": "9ed28f04fecf3963ce5aab62df2577faaf1c17284164a5223ddf6f2f1ad80402"
     },
     "configs/audio.example.json": {
       "bytes": 506,
@@ -152,6 +152,10 @@
       "bytes": 384,
       "sha256": "36e8970817309ed70a2e743e8f0e63ffb384a14f2f27d153c4c0c3436f5b3955"
     },
+    "examples/music_fixture.py": {
+      "bytes": 2143,
+      "sha256": "535714e358db49231a2e6db8fff48758dc0eb578d3cc51936c71e1ac7ef0c76e"
+    },
     "licenses/DFlash-MIT.txt": {
       "bytes": 1062,
       "sha256": "6fd2aebd899c0b48ea9abb845aef043c6dadff00a6726a10a1bc32db528a5422"
@@ -179,6 +183,10 @@
     "requirements-multimodal.txt": {
       "bytes": 133,
       "sha256": "dbfdc2df3bfa259de131e17db5aaa9c2afa4f1c2c98a78105ee2e97ebfa390f8"
+    },
+    "requirements-music.txt": {
+      "bytes": 15,
+      "sha256": "99f43573522565d7c480efd1f954892948033915df6a4e685327e995d3396eb6"
     },
     "requirements.txt": {
       "bytes": 207,
@@ -229,8 +237,8 @@
       "sha256": "58ff8b0c1f1adf43fde30be33301e305504a0fe9a7e1a49b582017b96f3dca35"
     },
     "scripts/coach_core/constants/commands.py": {
-      "bytes": 609,
-      "sha256": "92cf5f656703a076890b362906220a51ba94b16bf4d00e8796f561a9a3de10c2"
+      "bytes": 631,
+      "sha256": "8190a4f952f0b655a2ac592cf71ecf3e67f0f72162eb3db4dfcbd073bb0a6da8"
     },
     "scripts/coach_core/constants/configuration.py": {
       "bytes": 1347,
@@ -324,6 +332,10 @@
       "bytes": 2209,
       "sha256": "d855130a888fdc1bc0929df184ad5be6102b5f807fff1aba10c63e8f1a67a514"
     },
+    "scripts/commands/music.py": {
+      "bytes": 2317,
+      "sha256": "917705e5457f9bc856779116d4ce94d96b45705d26248b99ce8cd335e6d86804"
+    },
     "scripts/commands/preflight.py": {
       "bytes": 555,
       "sha256": "667deb8f12a5f3ef3d118ac4d6e014cf98fb15fb7c1a3a00c4326ac9471979c6"
@@ -415,6 +427,14 @@
     "scripts/multimodal/training.py": {
       "bytes": 7892,
       "sha256": "016b1daf07afbf3ca96a1e847dd71c7ab8584fba76da12494aea976c55c32f70"
+    },
+    "scripts/music_hybrid.py": {
+      "bytes": 5463,
+      "sha256": "bd4ab212806edd0473a2f2f82dd5ae1f04ef1c359b7e5ad4b1ebb12fe4525d4d"
+    },
+    "scripts/music_metric.py": {
+      "bytes": 8032,
+      "sha256": "5a7f6f247e5e13aded01b7bcb6be06d5e3a304c4d7443bee1d4da9f453fa6396"
     },
     "scripts/orchestration/__init__.py": {
       "bytes": 43,
@@ -595,6 +615,14 @@
     "tests/test_gguf_workflow.py": {
       "bytes": 5830,
       "sha256": "708613a50a6ea679e7cba07dfdb3be0e8b7a0d6a45e853e10aae37cf0101f07b"
+    },
+    "tests/test_music_hybrid.py": {
+      "bytes": 1469,
+      "sha256": "e801e2ae81b7e2a51eb93b701589f9cc14d4c0571f37a6a889ee41c550eeea08"
+    },
+    "tests/test_music_metric.py": {
+      "bytes": 2393,
+      "sha256": "c2a2047743d2ff5850a8ea2aaa10814ab8fa33258e09d5f4148f88b0d83c8156"
     },
     "tests/test_output_head.py": {
       "bytes": 4636,

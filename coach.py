@@ -10,7 +10,7 @@ from scripts.coach_core.constants.commands import COMMANDS
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Model Improvement Lab runs, fine-tunes and packages vision, speech, music and draft models.",
+        description="Train music retrieval heads, multimodal adapters and LLM drafts. Evaluate and export benchmark runs.",
     )
     parser.add_argument("command", choices=COMMANDS)
     parser.add_argument("arguments", nargs=argparse.REMAINDER, help=argparse.SUPPRESS)
