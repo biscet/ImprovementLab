@@ -4,6 +4,8 @@ import hashlib
 import json
 import time
 
+from scripts.benchmarking.quality import output_quality
+
 
 def measure_variant(server, label, rows, evidence_path):
     measurements = []
@@ -40,6 +42,7 @@ def measure_variant(server, label, rows, evidence_path):
                 "length_bucket": row["length_bucket"],
                 "output_sha256": hashlib.sha256(text.encode()).hexdigest(),
                 "content": text,
+                "output_quality": output_quality(text, result.get("reasoning_content") or ""),
                 "timings": timings,
                 "wall_seconds": time.monotonic() - begin,
             }

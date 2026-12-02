@@ -46,6 +46,59 @@ The demo writes synthetic files outside the source folder. It does not train a
 model or call DeepSeek. Tests that need PyTorch are skipped when it is absent.
 Choose a new demo directory for another run.
 
+## Share benchmark measurements
+
+```bash
+python3 coach.py benchmark-export "$RUN_DIR/evidence/benchmark-measurements.jsonl" > portable.json
+oborolabs llm-report portable.json
+```
+
+The first command works offline with completed no-draft, parent and candidate runs.
+It checks both repeats for every case and derives the number of timed decode steps
+from the server's native rate. The export contains ordinal case numbers, numeric
+timings, exact-output agreement flags and visible-answer quality flags. The latter
+count empty final answers and repetitive output, including repetition in reasoning
+when the runtime supplies it. Read the resulting JSON directly or use the
+`llm-report` command from OboroLabs.
+
+## GLM output-head experiments
+
+The output-head recipe learns two low-rank factors for `output.weight` while the
+GLM-5 Next backbone stays frozen. It reads a local GGUF, verifies its SHA-256,
+and checks the feature server's model path, alias, chat template and adapter list.
+Start a compatible ThunderLLM or llama-server locally with the same absolute model
+path, `--embeddings --pooling none`, and the selected chat template. The template's
+low-reasoning generation boundary must end in `<think></think>`. Install the training
+dependencies and the runtime's matching gguf-py package. Allocate sufficient batch,
+microbatch and context capacity for the requested token limit.
+
+```bash
+python3 coach.py train-output-head --base "$BASE_GGUF" --base-sha "$BASE_SHA256" \
+  --model-alias "$MODEL_ALIAS" --template "$CHAT_TEMPLATE" --server "$FEATURE_URL" \
+  --data "$TRAIN_JSONL" --run "$RUN_DIR" --round 1 --seconds 60
+python3 coach.py verify-gguf-merge "$BASE_GGUF" "$MERGED_GGUF" "$TARGET_DIGESTS"
+```
+
+Training JSONL rows have unique IDs, a domain from `reasoning`, `math`, `code`,
+`ru`, or `en`, and chat messages ending with an assistant answer. Each optimizer
+step samples one row per domain. The timer covers capture and updates. Repeat the
+same round to resume, or advance the round number after completion. The output
+contains an adapter GGUF and the optimizer checkpoint. The default device for
+training the head is CPU. Score the adapter separately with an adapter-aware runtime.
+For a merged model, supply an independently obtained JSON map from target tensor
+name to expected merged-byte SHA-256. The verifier checks the full tensor inventory,
+dimensions, target digests, and type and byte equality of every other tensor.
+
+The CPU router probe builds with the same GGML checkout used by ThunderLLM.
+It reports the sum of top-eight expert weights for four synthetic logits, using
+both denominator rules. These values measure numerical normalization.
+
+```bash
+cmake -S capture -B "$BUILD_DIR" -DLLAMA_CPP_DIR="$RUNTIME_SOURCE"
+cmake --build "$BUILD_DIR" --target router-normalization
+"$BUILD_DIR/router-normalization"
+```
+
 ## Train a DFlash2 draft
 
 Follow the [English guide](docs/guide.en.md). It covers the runtime build, CUDA

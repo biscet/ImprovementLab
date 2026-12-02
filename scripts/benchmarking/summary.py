@@ -3,6 +3,8 @@
 import statistics
 from collections import defaultdict
 
+from scripts.benchmarking.timings import decode_steps
+
 
 def matching_outputs(records, reference):
     matches = 0
@@ -19,7 +21,7 @@ def median_speed_by_language(rows):
             for row in rows
             if row["language"] == language
         ]
-        medians[language] = statistics.median(speeds)
+        medians[language] = statistics.median(speeds) if speeds else None
     return medians
 
 
@@ -28,11 +30,13 @@ def variant_summary(records, references):
     tokens = sum(row["timings"]["predicted_n"] for row in rows)
     decode_seconds = sum(row["timings"]["predicted_ms"] for row in rows) / 1000
     wall_seconds = sum(row["wall_seconds"] for row in rows)
-    decode_tps = tokens / decode_seconds if decode_seconds else 0
+    steps = sum(decode_steps(row["timings"]) for row in rows)
+    decode_tps = steps / decode_seconds if steps and decode_seconds else None
 
     return {
         "requests": len(rows),
         "new_tokens": tokens,
+        "timed_decode_steps": steps,
         "decode_tps": decode_tps,
         "wall_tps": tokens / wall_seconds,
         "same_as_parent": matching_outputs(records, references["parent"]),
@@ -53,9 +57,10 @@ def summarize(rows, measurements):
 
     parent = variants["parent"]
     candidate = variants["candidate"]
-    speedup = (candidate["decode_tps"] / parent["decode_tps"] - 1) * 100
+    comparable_speed = parent["decode_tps"] is not None and candidate["decode_tps"] is not None
+    speedup = (candidate["decode_tps"] / parent["decode_tps"] - 1) * 100 if comparable_speed else None
     same_outputs = candidate["same_as_parent"] == candidate["requests"]
-    faster_or_equal = candidate["decode_tps"] >= parent["decode_tps"]
+    faster_or_equal = comparable_speed and candidate["decode_tps"] >= parent["decode_tps"]
 
     return {
         "test_tasks": len(rows),

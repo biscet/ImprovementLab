@@ -24,3 +24,7 @@ foreach(target IN ITEMS dflash-capture dflash-tokenize)
   target_include_directories(${target} PRIVATE "${LLAMA_CPP_DIR}/src" "${LLAMA_CPP_DIR}/vendor")
   target_link_libraries(${target} PRIVATE llama-common llama)
 endforeach()
+
+add_executable(router-normalization router_normalization.cpp)
+target_compile_features(router-normalization PRIVATE cxx_std_17)
+target_link_libraries(router-normalization PRIVATE ggml ggml-cpu)
