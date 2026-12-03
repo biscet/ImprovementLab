@@ -58,12 +58,9 @@ class BenchmarkServer:
 
 def variant_command(original, draft, api_url=DEFAULT_CONFIG["benchmark_url"]):
     argv = list(original)
-    for option, value in (
-        ("--port", str(urlparse(api_url).port or 1238)),
-        ("--spec-type", "none" if draft is None else "draft-dflash"),
-    ):
-        argv[argv.index(option) + 1] = value
+    argv[argv.index("--port") + 1] = str(urlparse(api_url).port or 1238)
     if draft is None:
+        argv[argv.index("--spec-type") + 1] = "none"
         out, i = [], 0
         while i < len(argv):
             if argv[i].startswith("--spec-draft-"):

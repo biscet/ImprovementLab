@@ -208,6 +208,14 @@ class BenchmarkTests(unittest.TestCase):
         self.assertEqual(command[command.index("--port") + 1], "1238")
         self.assertIn("--slots", command)
 
+    def test_preserve_configured_draft_type_and_placement(self):
+        configured = list(self.argv)
+        configured[configured.index("--spec-type") + 1] = "draft-dflash2"
+        for draft in ("parent.gguf", "candidate.gguf"):
+            command = variant_command(configured, draft)
+            self.assertEqual(command[command.index("--spec-type") + 1], "draft-dflash2")
+            self.assertEqual(command[command.index("--spec-draft-device") + 1], "CUDA0")
+
     def test_candidate_uses_its_own_file(self):
         command = variant_command(self.argv, "candidate.gguf")
         self.assertEqual(command[command.index("--spec-draft-model") + 1], "candidate.gguf")

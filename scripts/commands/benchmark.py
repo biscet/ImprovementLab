@@ -12,7 +12,7 @@ from scripts.benchmarking.server import BenchmarkServer
 from scripts.benchmarking.server import variant_command as variant_command
 from scripts.benchmarking.summary import summarize
 from scripts.coach_core.configuration import command_argv, load_config
-from scripts.coach_core.files import atomic_json, read_rows
+from scripts.coach_core.files import atomic_json, read_rows, write_rows
 
 
 def interrupted(signum, frame):
@@ -29,7 +29,7 @@ def benchmark(cfg):
     server = BenchmarkServer(cfg["benchmark_url"])
     command = command_argv(cfg)
     evidence_path = run / "evidence/benchmark-measurements.jsonl"
-    evidence_path.write_text("")
+    write_rows(evidence_path, [])
     measurements = []
     variants = (
         ("no_draft", None),

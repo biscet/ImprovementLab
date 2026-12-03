@@ -28,23 +28,28 @@ def measure_variant(server, label, rows, evidence_path):
                     "min_p": 0,
                     "repeat_penalty": 1,
                     "seed": 731,
+                    "return_tokens": True,
                     "cache_prompt": False,
                 },
             )
+            wall_seconds = time.monotonic() - begin
             text = result.get("content", "")
             timings = result["timings"]
-            assert timings.get("cache_n", 0) == 0
+            if timings["cache_n"] != 0 or timings["prompt_n"] != row["prompt_tokens"]:
+                raise ValueError("Benchmark prompt token counts differ from the holdout")
             measurement = {
                 "variant": label,
                 "id": row["id"],
                 "repeat": repeat,
                 "language": row["language"],
                 "length_bucket": row["length_bucket"],
+                "prompt_sha256": hashlib.sha256(row["prompt"].encode()).hexdigest(),
+                "output_token_ids": result.get("tokens"),
                 "output_sha256": hashlib.sha256(text.encode()).hexdigest(),
                 "content": text,
                 "output_quality": output_quality(text, result.get("reasoning_content") or ""),
                 "timings": timings,
-                "wall_seconds": time.monotonic() - begin,
+                "wall_seconds": wall_seconds,
             }
             measurements.append(measurement)
             with evidence_path.open("a") as stream:
