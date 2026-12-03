@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Compare greedy token sequences, draft acceptance and matched decode rates with the configured draft type. Recreate the aggregate review offline with `benchmark-export --review`.
+
 - Fit single-axis music retrieval heads or CLAP/MERT rank fusion on frozen SBS-Music-Training inputs, export credited weights, and replay the held-out comparison in OboroLabs.
 
 - Added optional disjoint validation data, validation-loss checkpoint selection and learning-rate warmup for multimodal training.

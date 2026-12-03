@@ -14,7 +14,7 @@ measurements to OboroLabs.
 | Run a pretrained model, train an adapter, resume or prepare a Hugging Face package | `coach.py multimodal` |
 | Capture features and train DFlash2/D-PACE or offline EAGLE-3 drafts | `coach.py run`, `coach.py eagle3` |
 | Fit a GLM output head and verify a merged GGUF | `coach.py train-output-head`, `coach.py verify-gguf-merge` |
-| Compare serving runs and export measurements | `coach.py benchmark`, `coach.py benchmark-export` |
+| Check greedy token agreement, draft acceptance and speed | `coach.py benchmark`, `coach.py benchmark-export` |
 
 ## Train a music retrieval head
 
@@ -81,6 +81,31 @@ The demo writes synthetic files outside the source folder. It does not train a
 model or call DeepSeek. Tests that need PyTorch are skipped when it is absent.
 Choose a new demo directory for another run.
 
+## Evaluate a draft
+
+`coach.py benchmark` runs the same held-out prompts twice without a draft,
+with the parent draft and with the candidate. Both drafts use the configured
+`--spec-type` and device placement. The checks follow the
+[ThunderLLM experiments](https://github.com/biscet/ML-Docs/blob/main/docs/runtime/thunderllm.md).
+Recompute the aggregate review offline with Python alone.
+
+```bash
+python3 coach.py benchmark-export --review "$RUN_DIR/evidence/benchmark-measurements.jsonl"
+```
+
+- `candidate_vs` compares generated token IDs and text with both references.
+  `earliest_difference_1based` is the earliest differing position across pairs.
+  Check `token_pairs_checked` for missing observations.
+- `variants` reports agreement between repeats and draft tokens accepted divided
+  by tokens proposed across requests with counters.
+- `review_checks` requires matching prompts, cache and token counts, timed steps,
+  identical tokens and text across all runs, active drafts in every draft request,
+  no flagged empty or repetitive answers and decode speed at least equal to the parent.
+
+Older runs may lack evidence for these checks. A pass only qualifies the
+candidate for manual review on the measured inputs. It does not establish
+task accuracy or install a model.
+
 ## Share benchmark measurements
 
 ```bash
@@ -91,10 +116,11 @@ oborolabs llm-report portable.json
 The first command works offline with completed no-draft, parent and candidate runs.
 It checks both repeats for every case and derives the number of timed decode steps
 from the server's native rate. The export contains ordinal case numbers, numeric
-timings, exact-output agreement flags and visible-answer quality flags. The latter
+timings, text agreement flags and visible-answer quality flags. The latter
 count empty final answers and repetitive output, including repetition in reasoning
 when the runtime supplies it. Read the resulting JSON directly or use the
-`llm-report` command from OboroLabs.
+`llm-report` command from OboroLabs. Keep the source JSONL private. Both export
+modes omit text, token IDs, digests, original case identifiers and host metadata.
 
 ## GLM output-head experiments
 
