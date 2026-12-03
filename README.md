@@ -1,4 +1,4 @@
-# Model Improvement Lab
+![Model Improvement Lab](assets/model-improvement-lab.svg)
 
 [Русская версия](README.ru.md)
 

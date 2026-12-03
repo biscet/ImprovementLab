@@ -25,16 +25,20 @@
       "sha256": "bce4f122c8653e68fa4e5c26887f0b5c6dab0f99ecea4c89b1fa4629534f86a3"
     },
     "README.md": {
-      "bytes": 12432,
-      "sha256": "1bd9b029fca5f045ffe5e1f0a41e8b80ceb1c3529ee0c18ea4b67913ad09b8c4"
+      "bytes": 12467,
+      "sha256": "7d8c7b32c77bed82352d742722c7318121fab7f6797cca527474df865a570948"
     },
     "README.ru.md": {
-      "bytes": 17363,
-      "sha256": "63bb08312477f3e39a4302392ea1d2446e16c5f7b7510fe09799a32b1e0e7a7f"
+      "bytes": 17398,
+      "sha256": "f015927620d5f8b535433b88d6ff545ddf0e94ac4b98d0ddff2ffc4b636ad353"
     },
     "VERSION": {
       "bytes": 6,
       "sha256": "2985be8b28d3ade858e8d8fb4bc22f565b1bf6020dff982dce141f7721b9999c"
+    },
+    "assets/model-improvement-lab.svg": {
+      "bytes": 729,
+      "sha256": "8df4eb0ef6d6255c914fd9b0266fd4a53d8859992b0a1b504dd2ef131b9da83a"
     },
     "capture/CMakeLists.txt": {
       "bytes": 1130,
