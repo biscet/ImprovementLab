@@ -144,7 +144,7 @@ top-16 contains the gold token. The weighted sum is averaged over blocks.
 Validation and checkpoint selection use the uniform loss so that runs
 share a common scale. The training objective is frozen with the run plan.
 To switch objectives, prepare a new `run_dir`. See the paired experiment
-and its loss formula. [D-PACE in ML-Docs](https://github.com/biscet/ML-Docs/blob/main/docs/experiments/position-weighting.md)
+and its loss formula. [D-PACE in LM-Docs](https://github.com/biscet/LM-Docs/blob/main/docs/experiments/position-weighting.md)
 
 ## 6. Choose a public dataset example
 

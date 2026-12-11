@@ -76,8 +76,8 @@ python3 coach.py privacy-check
 > поддерживаемой модели захватите признаки самостоятельно и используйте
 > подходящий [рецепт SpecForge](https://github.com/sgl-project/SpecForge/blob/main/docs/sections/basic_usage/training.md).
 
-В ML-Docs описаны эксперимент D-PACE и формат признаков для EAGLE-3.
-[ML-Docs](https://github.com/biscet/ML-Docs)
+В LM-Docs описаны эксперимент D-PACE и формат признаков для EAGLE-3.
+[LM-Docs](https://github.com/biscet/LM-Docs)
 
 ## Примеры датасетов
 
