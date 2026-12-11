@@ -55,7 +55,7 @@ oborolabs music-test "$SBS" --profile mert --axis genre --weights ../mert-genre.
 Training updates only the retrieval weights. Validation chooses the head or
 rank mixture. OboroLabs compares the exported result with its baseline on test.
 Head JSONs record source hashes, encoder identity for single-bank profiles, the
-selection result and dataset credit. [Training protocol](https://github.com/biscet/ML-Docs/blob/main/docs/music/retrieval-training.md)
+selection result and dataset credit. [Training protocol](https://github.com/biscet/LM-Docs/blob/main/docs/music/retrieval-training.md)
 
 For your own embeddings, use the `custom` profile and the layout produced by
 the example. Store unique string `ids` and a finite `vectors` matrix in
@@ -86,7 +86,7 @@ Choose a new demo directory for another run.
 `coach.py benchmark` runs the same held-out prompts twice without a draft,
 with the parent draft and with the candidate. Both drafts use the configured
 `--spec-type` and device placement. The checks follow the
-[ThunderLLM experiments](https://github.com/biscet/ML-Docs/blob/main/docs/runtime/thunderllm.md).
+[ThunderLLM experiments](https://github.com/biscet/LM-Docs/blob/main/docs/runtime/thunderllm.md).
 Recompute the aggregate review offline with Python alone.
 
 ```bash
@@ -189,8 +189,8 @@ recipe on a V100 with SpecForge and llama.cpp.
 > capture its features separately and use a matching
 > [SpecForge recipe](https://github.com/sgl-project/SpecForge/blob/main/docs/sections/basic_usage/training.md).
 
-ML-Docs covers the D-PACE experiment and EAGLE-3 feature layout.
-[ML-Docs](https://github.com/biscet/ML-Docs)
+LM-Docs covers the D-PACE experiment and EAGLE-3 feature layout.
+[LM-Docs](https://github.com/biscet/LM-Docs)
 
 ## Vision, speech and audio experiments
 
