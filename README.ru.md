@@ -56,7 +56,7 @@ oborolabs music-test "$SBS" --profile mert --axis genre --weights ../mert-genre.
 Кандидаты обучаются на train, на validation выбираются веса. В OboroLabs можно
 сравнить результат с базовой метрикой на test. В JSON сохраняются хеши входов,
 результат выбора и авторство датасета. Для метрик по одному банку также
-указываются имя и ревизия энкодера. [Протокол обучения](https://github.com/biscet/ML-Docs/blob/main/docs/music/retrieval-training.ru.md)
+указываются имя и ревизия энкодера. [Протокол обучения](https://github.com/biscet/LM-Docs/blob/main/docs/music/retrieval-training.ru.md)
 
 Для своих эмбеддингов используйте профиль `custom` и структуру каталога из примера.
 В `encoder_bank/custom.npz` нужны уникальные строковые `ids` и матрица конечных
@@ -100,7 +100,7 @@ python3 coach.py privacy-check
 `coach.py benchmark` дважды прогоняет одни и те же отложенные задания без
 драфта, с исходным драфтом и с кандидатом. Для обоих драфтов сохраняются
 заданные `--spec-type` и размещение на устройствах. Методика основана на
-[экспериментах ThunderLLM](https://github.com/biscet/ML-Docs/blob/main/docs/runtime/thunderllm.ru.md).
+[экспериментах ThunderLLM](https://github.com/biscet/LM-Docs/blob/main/docs/runtime/thunderllm.ru.md).
 Для повторного расчёта сводки офлайн достаточно Python.
 
 ```bash
@@ -167,8 +167,8 @@ oborolabs llm-report portable.json
 > поддерживаемой модели захватите признаки самостоятельно и используйте
 > подходящий [рецепт SpecForge](https://github.com/sgl-project/SpecForge/blob/main/docs/sections/basic_usage/training.md).
 
-В ML-Docs описаны эксперимент D-PACE и формат признаков для EAGLE-3.
-[ML-Docs](https://github.com/biscet/ML-Docs)
+В LM-Docs описаны эксперимент D-PACE и формат признаков для EAGLE-3.
+[LM-Docs](https://github.com/biscet/LM-Docs)
 
 ## Зрение, речь и аудиовекторы
 
