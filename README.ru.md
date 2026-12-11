@@ -68,8 +68,8 @@ python3 coach.py privacy-check
 обучения и экспорта. Установка, подготовка замороженных таблиц target и
 возобновление обучения описаны в [инструкции EAGLE-3](docs/eagle3.ru.md).
 
-В ML-Docs описаны исходный эксперимент D-PACE и формат признаков Whittle
-для EAGLE-3. [ML-Docs](https://github.com/biscet/ML-Docs)
+В LM-Docs описаны исходный эксперимент D-PACE и формат признаков Whittle
+для EAGLE-3. [LM-Docs](https://github.com/biscet/LM-Docs)
 
 ## Примеры датасетов
 

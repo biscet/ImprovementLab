@@ -27,11 +27,11 @@
     },
     "README.md": {
       "bytes": 4806,
-      "sha256": "1a8491af2957c88e14fdacda4c2c6f3840dcfe7621a4774fcc90f66a557523d0"
+      "sha256": "3dcb6f24c65322f8e4304a3a4a1ff804c6593329ea097cf5ad7a10af25e8996f"
     },
     "README.ru.md": {
       "bytes": 7742,
-      "sha256": "d23c9e8260678965a6ff7671f44a0bf5fdbaab5422f777db572c702d82c41379"
+      "sha256": "249dc7727551bfcd3ff0ab75ff653885d658ba8752bc220613895c81354930e7"
     },
     "VERSION": {
       "bytes": 6,
@@ -103,19 +103,19 @@
     },
     "docs/eagle3.en.md": {
       "bytes": 4922,
-      "sha256": "e0a842792b1082189fee1171f8ec5e038070d7bf2862b6f4be40770afebf1ef2"
+      "sha256": "a26e09b4a437ac650ab3bd2a24e45fe12ea2cd58dda798913509e1131682cac7"
     },
     "docs/eagle3.ru.md": {
       "bytes": 6206,
-      "sha256": "0c829298c5a53b7466f602d7335aa8b5efdcfe75cfab3b2154ce602cdac3fb6f"
+      "sha256": "472c75f7f95f666404098772aaf3c292bf6e5e3f7a8a0b6beaef23a2ae8c7cfd"
     },
     "docs/guide.en.md": {
       "bytes": 15987,
-      "sha256": "670f51157a705da7c3b700dc79225ad112fac7650031d3ad782f0a54d335dfe6"
+      "sha256": "5289032b7ac24395238b911e2e03a2ec8f023757b1b950d9be0ae9a5069486cd"
     },
     "docs/guide.ru.md": {
       "bytes": 23402,
-      "sha256": "6a64e74cf1050b2ae60ace882b9bb89a23e5cf330538f819868f12a22aa117db"
+      "sha256": "5b2b59626165c5caab82eb7c8687c9b07fd9e461cfcf7718b8ba8310a179f31a"
     },
     "docs/releases.md": {
       "bytes": 2075,
