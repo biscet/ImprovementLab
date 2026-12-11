@@ -72,8 +72,8 @@ recipe on a V100 with SpecForge and llama.cpp.
 > capture its features separately and use a matching
 > [SpecForge recipe](https://github.com/sgl-project/SpecForge/blob/main/docs/sections/basic_usage/training.md).
 
-ML-Docs covers the D-PACE experiment and EAGLE-3 feature layout.
-[ML-Docs](https://github.com/biscet/ML-Docs)
+LM-Docs covers the D-PACE experiment and EAGLE-3 feature layout.
+[LM-Docs](https://github.com/biscet/LM-Docs)
 
 ## Public dataset examples
 
