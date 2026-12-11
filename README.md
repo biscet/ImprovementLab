@@ -63,8 +63,8 @@ weights token and selector losses.
 The [EAGLE-3 guide](docs/eagle3.en.md) covers setup, preparation of frozen target
 tables, and resuming an offline run with SpecForge and llama.cpp.
 
-The research notes in ML-Docs cover the original D-PACE experiment and the
-Whittle EAGLE-3 feature format. [ML-Docs](https://github.com/biscet/ML-Docs)
+The research notes in LM-Docs cover the original D-PACE experiment and the
+Whittle EAGLE-3 feature format. [LM-Docs](https://github.com/biscet/LM-Docs)
 
 ## Public dataset examples
 

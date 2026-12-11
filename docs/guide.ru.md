@@ -140,7 +140,7 @@ embedding и output head из GGUF. Отдельные полные FP16/BF16-в
 Для валидации и выбора checkpoint используется uniform loss. Это даёт
 общую шкалу для сравнения. Функция потерь закрепляется в плане обучения.
 Чтобы сменить её, подготовьте новый `run_dir`. Формула и парный эксперимент
-описаны в ML-Docs. [D-PACE](https://github.com/biscet/ML-Docs/blob/main/docs/experiments/position-weighting.ru.md)
+описаны в LM-Docs. [D-PACE](https://github.com/biscet/LM-Docs/blob/main/docs/experiments/position-weighting.ru.md)
 
 ## 6. Публичные датасеты
 

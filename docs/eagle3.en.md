@@ -109,6 +109,6 @@ Serve the draft with the patched `llama-server` using
 `--spec-type draft-eagle3 --spec-draft-model "$DRAFT"`. Capture and inference
 use the same Whittle feature layout, `native-attn-mix-v1`.
 
-ML-Docs covers the feature layout, token alignment and original V100 smoke run.
-[Offline training](https://github.com/biscet/ML-Docs/blob/main/docs/eagle3/offline-v100.md)
-· [Whittle features](https://github.com/biscet/ML-Docs/blob/main/docs/eagle3/whittle-features.md)
+LM-Docs covers the feature layout, token alignment and original V100 smoke run.
+[Offline training](https://github.com/biscet/LM-Docs/blob/main/docs/eagle3/offline-v100.md)
+· [Whittle features](https://github.com/biscet/LM-Docs/blob/main/docs/eagle3/whittle-features.md)

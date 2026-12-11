@@ -110,6 +110,6 @@ python3 coach.py eagle3 export --specforge "$SF" --python "$PY" \
 `--spec-type draft-eagle3 --spec-draft-model "$DRAFT"`. Захват и инференс
 используют один формат признаков Whittle, `native-attn-mix-v1`.
 
-В ML-Docs описаны формат признаков, сдвиг токенов и исходный короткий прогон
-на V100. [Офлайн-обучение](https://github.com/biscet/ML-Docs/blob/main/docs/eagle3/offline-v100.ru.md)
-· [Признаки Whittle](https://github.com/biscet/ML-Docs/blob/main/docs/eagle3/whittle-features.ru.md)
+В LM-Docs описаны формат признаков, сдвиг токенов и исходный короткий прогон
+на V100. [Офлайн-обучение](https://github.com/biscet/LM-Docs/blob/main/docs/eagle3/offline-v100.ru.md)
+· [Признаки Whittle](https://github.com/biscet/LM-Docs/blob/main/docs/eagle3/whittle-features.ru.md)
