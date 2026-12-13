@@ -2,7 +2,7 @@
 
 ## English
 
-The public repository is [Model Improvement Lab](https://github.com/biscet/Model-Improvement-Lab).
+The public repository is [Model Improvement Lab](https://github.com/biscet/ImprovementLab).
 Version 1.0.0 starts this source repository's history independently of model
 weights and dataset versions.
 
@@ -31,7 +31,7 @@ release snapshot.
 
 ## Русский
 
-Публичный репозиторий — [Model Improvement Lab](https://github.com/biscet/Model-Improvement-Lab).
+Публичный репозиторий — [Model Improvement Lab](https://github.com/biscet/ImprovementLab).
 Версия 1.0.0 начинает историю исходников независимо от версий весов и датасетов.
 
 - Разработка идёт в `main`. Тег `v3.0.0` фиксирует опубликованную версию.

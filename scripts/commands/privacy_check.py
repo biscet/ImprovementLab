@@ -5,7 +5,9 @@ import argparse
 import json
 from pathlib import Path
 
-from scripts.coach_core.constants.privacy import FORBIDDEN_SUFFIXES, IGNORED_DIRECTORIES, PATTERNS
+from scripts.coach_core.constants.privacy import (
+    FORBIDDEN_SUFFIXES, IGNORED_DIRECTORIES, PATTERNS, PRIVATE_DIRECTORIES,
+)
 
 
 def inspect(root):
@@ -21,11 +23,14 @@ def inspect(root):
             findings.append({"file": str(rel), "kind": "symlink"})
             continue
         private_suffix = path.suffix.lower() in FORBIDDEN_SUFFIXES
-        private_config = path.name == ".env" or path.name.endswith(".local.json")
+        private_config = (
+            path.name == ".env" or path.name.endswith(".local.json")
+            or (path.name.startswith(".env.") and path.name != ".env.example")
+        )
         if private_suffix or private_config:
             findings.append({"file": str(rel), "kind": "private_or_binary_artifact"})
             continue
-        if any(part in ("runs", "models", "data", "verification") for part in rel.parts):
+        if PRIVATE_DIRECTORIES.intersection(rel.parts):
             findings.append({"file": str(rel), "kind": "runtime_artifact"})
             continue
         try:

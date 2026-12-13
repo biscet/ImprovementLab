@@ -162,6 +162,21 @@ class PrivacyTests(unittest.TestCase):
             (Path(tmp) / "draft.gguf").write_bytes(b"not-a-model")
             self.assertEqual(len(inspect(tmp)["findings"]), 2)
 
+    def test_local_music_artifacts_are_rejected_even_when_empty(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            private = {
+                ".env.local", "clap.local.json", "mel.npy", "bank.npz", "sample.wav",
+                "training.log", "metrics.jsonl", "datasets/index.json",
+                "checkpoints/state.json", "outputs/profiles.json", ".huggingface/token",
+            }
+            for name in private:
+                path = root / name
+                path.parent.mkdir(exist_ok=True)
+                path.touch()
+            (root / ".env.example").write_text("DEEPSEEK_API_KEY=")
+            self.assertEqual({row["file"] for row in inspect(root)["findings"]}, private)
+
     def test_private_home_is_reported_without_its_content(self):
         with tempfile.TemporaryDirectory() as tmp:
             value = "/" + "home" + "/" + "example_private_user"

@@ -1,4 +1,4 @@
-"""Fit music retrieval heads or CLAP/MERT rank fusion on the Oboro SBS dataset."""
+"""Train CLAP, music retrieval heads or CLAP/MERT rank fusion on the Oboro SBS dataset."""
 
 import argparse
 import json
@@ -16,7 +16,18 @@ def main():
     train.add_argument('--axis', required=True, help='SBS comparison axis, e.g. genre or melody')
     train.add_argument('--publisher', help='public credit to include in this trained head')
     train.add_argument('--output', type=Path, required=True, help='new head JSON, e.g. runs/genre.json')
+    clap = subparsers.add_parser('clap', help='fine-tune CLAP on SBS captions and triplets')
+    clap.add_argument('action', choices=('prepare', 'verify', 'train', 'status', 'prepare-test', 'merge', 'verify-merged', 'test'))
+    clap.add_argument('--config', type=Path, required=True)
+    clap.add_argument('--resume', action='store_true')
+    clap.add_argument('--wait-for-gpu', type=int, metavar='FREE_MIB',
+                      help='wait for the GPU UUID in CUDA_VISIBLE_DEVICES before training')
+    clap.add_argument('--workers', type=int, default=4, help='CPU workers for preparation')
     args = parser.parse_args()
+    if args.command == 'clap':
+        from scripts.clap_data import execute
+        print(json.dumps(execute(args), indent=2, allow_nan=False))
+        return
     if args.output.exists():
         parser.error(f'Output already exists: {args.output}')
     try:

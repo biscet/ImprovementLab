@@ -322,6 +322,18 @@ request. Results include response hashes, timings and language slices.
 It does not validate the target's full context window or independently score
 all generated solutions. It does not install the candidate.
 
+See [Draft evaluation and GLM output heads](llm-experiments.en.md) for the
+agreement checks and the commands to export measurements without prompt text.
+
+### DFlash2 limitations
+
+The portable controller has CPU and mocked integration tests. Validate the
+complete GPU workflow on your own setup before relying on its results.
+The recipe fixes the feature layers, vocabulary and draft architecture in code.
+Changing `target_model` alone cannot make another architecture compatible.
+The example runs for at most one pass. DeepSeek may stop it earlier.
+Measure serving speed and answer quality separately from loss and prefix metrics.
+
 ## 13. Find a failure
 
 | Symptom | Where to look or what to change |

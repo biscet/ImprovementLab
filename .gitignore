@@ -49,3 +49,4 @@ download-parts/
 *.ckpt
 # Local music embedding banks
 *.npz
+*.npy
