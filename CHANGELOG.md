@@ -1,19 +1,18 @@
 # Changelog
 
-## Unreleased
+## 3.1.0 · 2026-12-15
 
+- Train a MuQ-MuLan caption adapter on frozen embeddings. Resume timed training, run ten validation-selected strategies, fit CPU presets, blend adapters, refine with tags and merge the selected projection.
+- Add the experimental Compact training workflow for Routes v2. Keep the music branch frozen while adapting semantic search, verify the FP16 export and evaluate on a held-out split. The trainer requires local inputs and CUDA.
+- Index songs and passages with separate music and semantic vectors in `route_index.py` and combine audio and text queries.
+- Display the release version with `python3 coach.py --version`.
 - Flag local environment files, training data, audio, embedding banks and run artifacts in `privacy-check`.
 - Move music retrieval, draft evaluation and GLM examples into bilingual guides in `docs/`.
 - Merge the best CLAP weights into one switchable model, verify each profile and compare retrieval on the held-out SBS split.
-
 - Continue from the best CLAP adapter with a shared time budget and independent validation, recovery and exports for each similarity profile.
-
 - Fine-tune CLAP on SBS audio and text with LoRA, simultaneous positive matches, GPU admission by UUID, resumable timed training and validation-based model selection.
-
 - Compare greedy token sequences, draft acceptance and matched decode rates with the configured draft type. Recreate the aggregate review offline with `benchmark-export --review`.
-
 - Fit single-axis music retrieval heads or CLAP/MERT rank fusion on frozen SBS-Music-Training inputs, export credited weights, and replay the held-out comparison in OboroLabs.
-
 - Added optional disjoint validation data, validation-loss checkpoint selection and learning-rate warmup for multimodal training.
 - Count successful optimizer updates separately from AMP-skipped steps, and reject candidates with no updates or nonfinite parameters.
 - Use a conservative initial FP16 loss scale and document GPU selection by UUID.

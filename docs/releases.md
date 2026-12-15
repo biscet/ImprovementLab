@@ -2,46 +2,42 @@
 
 ## English
 
-The public repository is [Model Improvement Lab](https://github.com/biscet/ImprovementLab).
-Version 1.0.0 starts this source repository's history independently of model
-weights and dataset versions.
+[Model Improvement Lab](https://github.com/biscet/ImprovementLab) versions
+the source code separately from models and datasets.
 
-- `main` contains ongoing development. Tag `v3.0.0` pins the released version.
-- The `v2.0.1`, `v2.0.0` and `v1.0.0` branches preserve earlier releases.
+| Version | Source |
+| --- | --- |
+| [3.1.0](https://github.com/biscet/ImprovementLab/releases/tag/v3.1.0) | Tag `v3.1.0` · [Changelog](../CHANGELOG.md) |
+| [3.0.0](https://github.com/biscet/ImprovementLab/tree/v3.0.0) | Tag `v3.0.0` |
+| 2.0.1, 2.0.0, 1.0.0 | Historical branches `v2.0.1`, `v2.0.0`, `v1.0.0` |
 
-Before the next release, update VERSION and CHANGELOG and review the intended
-source changes. Run the relevant tests and the source privacy check, then commit
-the reviewed source and publish it to `main`. When archiving the previous release,
-branch from its commit and publish the snapshot alongside `main`.
+For each release, update `VERSION`, `NOTICE`, both guides and the changelog.
+Review the staged paths. Rebuild `PUBLIC_FILES.json` from the exact published
+files, omitting the manifest itself. Run these checks from a clean source tree.
 
 ```bash
-git switch main
-git branch v3.0.0 'refs/tags/v3.0.0^{commit}'
+python3 coach.py --version
 python3 -m unittest discover -s tests -v
 python3 coach.py privacy-check
-git status --short
-git diff --cached
-git commit -m "Release Model Improvement Lab v3.1.0"
-git push --atomic origin main refs/heads/v3.0.0
 ```
 
-Stage the intended files before committing. Keep private datasets, weights,
-credentials and run artifacts out of Git. Do not force-push over a published
-release snapshot.
+Publish the reviewed commit on `main` and an annotated tag pointing to it.
+Keep prior tags and branches intact. Build the release archive from that tag
+and publish the SHA-256 checksums alongside it. Keep credentials, local settings,
+weights, datasets, indexes and training runs outside the release.
 
 ## Русский
 
-Публичный репозиторий — [Model Improvement Lab](https://github.com/biscet/ImprovementLab).
-Версия 1.0.0 начинает историю исходников независимо от версий весов и датасетов.
+Версии [Model Improvement Lab](https://github.com/biscet/ImprovementLab)
+относятся к исходному коду. У моделей и наборов данных свои версии.
+В таблице выше указаны теги выпусков 3.1.0 и 3.0.0 и ветки ранних версий.
 
-- Разработка идёт в `main`. Тег `v3.0.0` фиксирует опубликованную версию.
-- Предыдущие выпуски сохранены в ветках `v2.0.1`, `v2.0.0` и `v1.0.0`.
+Перед выпуском обновите `VERSION`, `NOTICE`, оба руководства и список изменений.
+Проверьте подготовленные к публикации файлы. Пересоберите `PUBLIC_FILES.json`
+по их содержимому, исключив сам манифест. В чистой копии выполните команды
+проверки версии, тестов и приватности из примера выше.
 
-Перед выпуском обновите VERSION и CHANGELOG, проверьте состав изменений,
-необходимые тесты и privacy-check. Сохраните проверенные изменения в коммите
-и отправьте его в `main`. Если предыдущий выпуск нужно сохранить, создайте
-ветку от его коммита и отправьте обе ветки одним push.
-Нужные файлы следует заранее добавить в staging.
-
-Не добавляйте в Git приватные датасеты, веса, ключи и результаты рабочих run.
-Не перезаписывайте опубликованные срезы через force-push.
+Опубликуйте проверенный коммит в `main` и создайте для него аннотированный тег.
+Сохраните прежние ветки и теги. Соберите архив из тега и приложите к выпуску
+контрольные суммы SHA-256. Ключи, локальные настройки, веса, наборы данных,
+индексы и результаты обучения храните отдельно.

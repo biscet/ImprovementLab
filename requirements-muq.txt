@@ -1,0 +1,18 @@
+# Python 3.12. Install matching CUDA wheels first on Linux GPU hosts.
+torch==2.8.0
+torchaudio==2.8.0
+torchvision==0.23.0
+transformers==4.46.3
+tokenizers==0.20.3
+huggingface-hub==0.36.2
+safetensors==0.6.2
+muq==0.1.0
+x-clip==0.14.4
+numpy==2.2.6
+scipy==1.15.3
+librosa==0.11.0
+nnAudio==0.3.3
+soundfile==0.13.1
+einops==0.8.1
+easydict==1.13
+sentencepiece==0.2.1

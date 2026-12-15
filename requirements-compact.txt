@@ -1,0 +1,2 @@
+# The Routes encoder uses the CLAP processor and the same PyTorch stack.
+-r requirements-clap.txt

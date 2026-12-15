@@ -1,4 +1,4 @@
-"""Train CLAP, music retrieval heads or CLAP/MERT rank fusion on the Oboro SBS dataset."""
+"""Train CLAP, MuQ text adapters, compact Routes models, retrieval heads or CLAP/MERT rank fusion on SBS."""
 
 import argparse
 import json
@@ -23,7 +23,27 @@ def main():
     clap.add_argument('--wait-for-gpu', type=int, metavar='FREE_MIB',
                       help='wait for the GPU UUID in CUDA_VISIBLE_DEVICES before training')
     clap.add_argument('--workers', type=int, default=4, help='CPU workers for preparation')
+    from scripts.muq_command import add_parser
+    add_parser(subparsers)
+    compact = subparsers.add_parser('compact', help='train or evaluate a dual-vector Routes v2 music model')
+    compact.add_argument('action', choices=('train', 'status', 'test'))
+    compact.add_argument('--config', type=Path, required=True)
+    compact.add_argument('--resume', action='store_true', help='resume an interrupted training run')
     args = parser.parse_args()
+    if args.command == 'compact':
+        try:
+            from scripts.compact_train import execute
+            print(json.dumps(execute(args), indent=2, allow_nan=False))
+        except (OSError, KeyError, TypeError, ValueError, RuntimeError, ModuleNotFoundError) as error:
+            parser.error(str(error))
+        return
+    if args.command == 'muq':
+        from scripts.muq_command import execute
+        try:
+            print(json.dumps(execute(args), indent=2, allow_nan=False))
+        except (OSError, KeyError, ValueError, ModuleNotFoundError) as error:
+            parser.error(str(error))
+        return
     if args.command == 'clap':
         from scripts.clap_data import execute
         print(json.dumps(execute(args), indent=2, allow_nan=False))

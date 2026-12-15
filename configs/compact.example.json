@@ -1,0 +1,21 @@
+{
+  "root": "../compact",
+  "run": "runs/base",
+  "dataset": "../SBS-Music-Training",
+  "mel_dirs": ["../compact/mel"],
+  "init": "../compact/routes-v1.safetensors",
+  "init_sha256": "",
+  "bank": "../compact/parent.npz",
+  "bank_sha256": "",
+  "extra": "../compact/expanded.json",
+  "extra_sha256": "",
+  "extra_emb": "../compact/expanded.npz",
+  "extra_emb_sha256": "",
+  "round": 0,
+  "seed": 421814,
+  "seconds": 3600,
+  "first_eval": 100,
+  "eval_s": 210,
+  "save_s": 120,
+  "smoke": false
+}

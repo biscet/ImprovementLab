@@ -13,8 +13,8 @@
       "sha256": "4ee55f2f4c42a79d73f34a540c59925b917e55501d33cc36ca8b7f7e962fe814"
     },
     "CHANGELOG.md": {
-      "bytes": 3652,
-      "sha256": "d2e1f2b9bcf2cc163d0c6eef647dc124e54d6e2293006f84af62361ed8c9c4a1"
+      "bytes": 4277,
+      "sha256": "1f29004b307e6cb4db14002b867f6d24cc65c481aadaa80a782ca5f379bc2923"
     },
     "LICENSE": {
       "bytes": 11358,
@@ -22,19 +22,19 @@
     },
     "NOTICE": {
       "bytes": 2004,
-      "sha256": "bce4f122c8653e68fa4e5c26887f0b5c6dab0f99ecea4c89b1fa4629534f86a3"
+      "sha256": "f3e69b3a1f6b11a962b1bdb378ff14402642090fb0f3f90c0b5a0d9683fdec2d"
     },
     "README.md": {
-      "bytes": 2173,
-      "sha256": "dbda7c980bb99908705305d2661a18b0a845d5f3f42b86b532f8d1c2474f7a53"
+      "bytes": 3482,
+      "sha256": "3d947dc56d02348e0656b9f5fa1656c75b65ceec373db281341d64ece81ced82"
     },
     "README.ru.md": {
-      "bytes": 3115,
-      "sha256": "462d40374072e0d42cf47aa0364350c8e0fdc8a29cc3dbe94c0394f3ed8a2323"
+      "bytes": 5424,
+      "sha256": "005c4c878ac85ffc9bf8e83309474073e243569b87f9ed387c66450e6dbb8071"
     },
     "VERSION": {
       "bytes": 6,
-      "sha256": "2985be8b28d3ade858e8d8fb4bc22f565b1bf6020dff982dce141f7721b9999c"
+      "sha256": "b2f44d3b6e29f8b1b73ea4735f006affc4d198e1fd9c7d50e736159b1ef636c6"
     },
     "assets/model-improvement-lab.svg": {
       "bytes": 729,
@@ -93,8 +93,8 @@
       "sha256": "e4e72ea4e38b92bcd3fd19054ed8d0098dcde3c72bb1ee3a49675deba4c0934f"
     },
     "coach.py": {
-      "bytes": 816,
-      "sha256": "9ed28f04fecf3963ce5aab62df2577faaf1c17284164a5223ddf6f2f1ad80402"
+      "bytes": 1026,
+      "sha256": "e74722f08fbf5d9ace7a44a797f3955affc22e9ad48ad1dbeded83b6032f259b"
     },
     "configs/audio.example.json": {
       "bytes": 506,
@@ -103,6 +103,10 @@
     "configs/clap-sbs.example.json": {
       "bytes": 771,
       "sha256": "1fc4bdbf9f4f04fc2560d092fcb92afda315c60180874260d13d9eff805ef8c5"
+    },
+    "configs/compact.example.json": {
+      "bytes": 497,
+      "sha256": "feb0b265751a0e5bc02c3478434594b68fdc1712b2a18bf35a4d8b4920799f36"
     },
     "configs/example.json": {
       "bytes": 2236,
@@ -125,8 +129,8 @@
       "sha256": "9bb2f286c9532aa5902a5c33269f637f89fe6f8a39ec53d129d7979a43fd68d0"
     },
     "docs/architecture.ru.md": {
-      "bytes": 11313,
-      "sha256": "b53257644c6265997950dafdb9650d6f9a1da3669c89e95b61fb5dc10931c112"
+      "bytes": 11668,
+      "sha256": "217f4439df938e0033bf0b1a07fd637933b4ebac1e7d99bd07e37ff43c06e329"
     },
     "docs/clap-sbs.md": {
       "bytes": 9268,
@@ -135,6 +139,14 @@
     "docs/clap-sbs.ru.md": {
       "bytes": 11671,
       "sha256": "294ae1e0a611b13f559386867e6bb3dc8c7bbd8d1164abb087022a737835a89d"
+    },
+    "docs/compact.md": {
+      "bytes": 5267,
+      "sha256": "3e8c0b84698bf4689e57c77992c0479997c81a2c70f14052206dd9f23b840864"
+    },
+    "docs/compact.ru.md": {
+      "bytes": 8568,
+      "sha256": "0f6b69807e40fa0710d8384d80f46a4bb7243fdc4e83a81f986b948dda52636d"
     },
     "docs/eagle3.en.md": {
       "bytes": 5399,
@@ -146,11 +158,11 @@
     },
     "docs/guide.en.md": {
       "bytes": 17005,
-      "sha256": "7841bd39104ae2dd49d5211e2b5279ff380c430ed6ae90452a06cd44eedf5a9b"
+      "sha256": "dba6df29121390de04f60368e379c430ac841aa4b75cacd636a24d37f50dd5e0"
     },
     "docs/guide.ru.md": {
       "bytes": 25137,
-      "sha256": "92436e1b37b941d8b58d814b71d0e84ff3a9b56e45c88161d55620bbce6a986e"
+      "sha256": "d9be4fb04bf2f6f45f549814ff3724068fa7af1af2644e3b016331bc942a3dae"
     },
     "docs/llm-experiments.en.md": {
       "bytes": 4623,
@@ -164,6 +176,14 @@
       "bytes": 7008,
       "sha256": "0ceaf1f5f442dd27e9c94e19e0ccbee40f336634eb64e11574e515cec8f96551"
     },
+    "docs/muq-sbs.md": {
+      "bytes": 9822,
+      "sha256": "36f92047451f8de0435e67b6b65ed73b7c6e09568af1465bfddb788c10a80fbb"
+    },
+    "docs/muq-sbs.ru.md": {
+      "bytes": 15409,
+      "sha256": "298fa28147448a2549d9d82536d89f2eb49eb8e14c60204a36208ca72b7186dd"
+    },
     "docs/music-retrieval.en.md": {
       "bytes": 3159,
       "sha256": "019651898f320c4a069ff94d1890cc9403c7d5d4546f00d2e38274e66f6699aa"
@@ -173,8 +193,8 @@
       "sha256": "35a8c9b2833913cc30c3f242e81ec06f2d0fee0844d58a5880a6f5d0505eb15a"
     },
     "docs/releases.md": {
-      "bytes": 2480,
-      "sha256": "8f9d10debd53e439aa17de7acd73a409c67ec5c98c221f8e05bad5576fce37b9"
+      "bytes": 2499,
+      "sha256": "6d5f2ad620c388fa08a81b90bf6e35312c8f8a520ee3eb4f368c9576fd1e22b9"
     },
     "examples/huggingface-datasets.json": {
       "bytes": 798,
@@ -212,6 +232,10 @@
       "bytes": 99,
       "sha256": "812769f24db35ca1cb202b63ee334fb2fd13467edfb8f0c59afec9cf3fa22fd3"
     },
+    "requirements-compact.txt": {
+      "bytes": 98,
+      "sha256": "9aca6e38c1fffc6db7de8e816a25e28961c00cd9129cf4b0858889cdc5971cba"
+    },
     "requirements-eagle3.txt": {
       "bytes": 275,
       "sha256": "2725a4ca6de22841d27c5bb4ae2f4df591fddc07f5dc6a727177d041edaca51d"
@@ -219,6 +243,10 @@
     "requirements-multimodal.txt": {
       "bytes": 133,
       "sha256": "dbfdc2df3bfa259de131e17db5aaa9c2afa4f1c2c98a78105ee2e97ebfa390f8"
+    },
+    "requirements-muq.txt": {
+      "bytes": 356,
+      "sha256": "e32438a4269be24b38d527d696b44d044bc7ba7a96d1271c16514c86156762a1"
     },
     "requirements-music.txt": {
       "bytes": 15,
@@ -228,9 +256,17 @@
       "bytes": 207,
       "sha256": "cc714260af5a900e0f8e1d731e67217d322cea6c5fcbbce12487fe01bbeb9bd5"
     },
+    "route_index.py": {
+      "bytes": 14035,
+      "sha256": "de20e4dbcdaea44244f72e6cdbf4b1625b9a986dd558274b44eb6a21720a6131"
+    },
     "scripts/__init__.py": {
       "bytes": 84,
       "sha256": "a8700799e76c31fa68cd8ec1dd46779831c201b516ac09118505d2938c734b59"
+    },
+    "scripts/band_routes.py": {
+      "bytes": 6054,
+      "sha256": "5231e0ff251d7344fd0620eebbea43ae9bbfa5608805f02c262c7f7db629b672"
     },
     "scripts/benchmarking/__init__.py": {
       "bytes": 42,
@@ -413,8 +449,8 @@
       "sha256": "d855130a888fdc1bc0929df184ad5be6102b5f807fff1aba10c63e8f1a67a514"
     },
     "scripts/commands/music.py": {
-      "bytes": 3079,
-      "sha256": "8d078d2359dadb20357c9a5dedc6dab5e25b25ab167c899b3061eae9b7aba148"
+      "bytes": 4137,
+      "sha256": "4fca767bdd44fb65f01dbca79134aa518a131df219290bf5221ccd423c7b341e"
     },
     "scripts/commands/preflight.py": {
       "bytes": 555,
@@ -455,6 +491,26 @@
     "scripts/commands/verify_tokens.py": {
       "bytes": 1894,
       "sha256": "530e5d916378c5ee8dbf0aab2d1664baa8c8133226606b5dfecf81ff686324ff"
+    },
+    "scripts/compact_data.py": {
+      "bytes": 12043,
+      "sha256": "7da18afd853f94edb8c47283ce34450b6b2bd9825c5684a971c33bbaa5bb5c17"
+    },
+    "scripts/compact_learning.py": {
+      "bytes": 10907,
+      "sha256": "2eb5206553bbbc368417ebb443535ddbdfba87b9e9aabbc574f4f8b18ce258b4"
+    },
+    "scripts/compact_model.py": {
+      "bytes": 6739,
+      "sha256": "3aab361e0b60e5cd1806c87542fa3cc2408c98d883edb69ae89f10ea5cf547d8"
+    },
+    "scripts/compact_policy.py": {
+      "bytes": 6638,
+      "sha256": "179c478766f2042eac2ffa1ca2b7315fff3a5a6c5a409231916a4fa86e404eb4"
+    },
+    "scripts/compact_train.py": {
+      "bytes": 20652,
+      "sha256": "33a9e8f743a267cdbc007efda0287752e8130bbef5d901f90ba975303bc0cc64"
     },
     "scripts/mentoring/__init__.py": {
       "bytes": 79,
@@ -507,6 +563,46 @@
     "scripts/multimodal/training.py": {
       "bytes": 7892,
       "sha256": "016b1daf07afbf3ca96a1e847dd71c7ab8584fba76da12494aea976c55c32f70"
+    },
+    "scripts/muq_alignment.py": {
+      "bytes": 5245,
+      "sha256": "a0a57829050e2496da28201afe9425341bb47c7d2b2711947c74aacb5a1ef698"
+    },
+    "scripts/muq_blend.py": {
+      "bytes": 1707,
+      "sha256": "61600daf4cc31497fd5f4fd8d5f8b06f70168c80fa5c223ce838a4073c40412f"
+    },
+    "scripts/muq_command.py": {
+      "bytes": 4881,
+      "sha256": "6108ac1994290eaab52b92e059685dd55ff46fd342ab5653a63a2ef8e0ecc762"
+    },
+    "scripts/muq_cycles.py": {
+      "bytes": 5677,
+      "sha256": "9ed279cb78c373e2ecef1a030c47733bbdc467fa74ed31756e2fa08d698a5570"
+    },
+    "scripts/muq_data.py": {
+      "bytes": 2947,
+      "sha256": "238bb529bb56fdf67343cf137b295abc4b8fa532ffc2fb9b46301c4e897e471d"
+    },
+    "scripts/muq_merge.py": {
+      "bytes": 5065,
+      "sha256": "6b408a2536105f7a859c4302e5fb63c09bbe2f5b97d2b3c58a921b44e07f5c4b"
+    },
+    "scripts/muq_prepare.py": {
+      "bytes": 10946,
+      "sha256": "7fe63b41135b8c2317a41cc0a51b56866d0d3a00fca4c678c49e1b23a16f15cb"
+    },
+    "scripts/muq_spectral.py": {
+      "bytes": 4806,
+      "sha256": "132a0878a05d3d01627367a20a9190f3523b6f2280f283a6f0779e0cc41ec292"
+    },
+    "scripts/muq_tagcontrast.py": {
+      "bytes": 4728,
+      "sha256": "7e6f1dcc3e092aa747ca75ed88b447f1bc5fca522a77c495c559815c6c47a008"
+    },
+    "scripts/muq_train.py": {
+      "bytes": 12657,
+      "sha256": "7acdabc6352ce96c7311a412e5df6d5846e8f988bf99394b0c84070f053d0e51"
     },
     "scripts/music_hybrid.py": {
       "bytes": 5463,
@@ -700,6 +796,10 @@
       "bytes": 7377,
       "sha256": "01e560b7bcb050fdc4599c20867bb42b02551f05d96aa8876ec15ef369f934d4"
     },
+    "tests/test_compact.py": {
+      "bytes": 8301,
+      "sha256": "7c9ba124fb1030d93084521aedbdb83f40b1bb51e294bc1c6062a945b2826ce3"
+    },
     "tests/test_coordinator.py": {
       "bytes": 8655,
       "sha256": "e30cfce2d06b5a726f7a116f0b730b0d77a05bd3cfcf16621a000dfb6b434026"
@@ -715,6 +815,34 @@
     "tests/test_gguf_workflow.py": {
       "bytes": 5830,
       "sha256": "708613a50a6ea679e7cba07dfdb3be0e8b7a0d6a45e853e10aae37cf0101f07b"
+    },
+    "tests/test_muq_alignment.py": {
+      "bytes": 9025,
+      "sha256": "97e5a95ee5c62da5fabbd6096416bb586022c68de5a1e3dd5bc13d20e0f8aef0"
+    },
+    "tests/test_muq_cycles.py": {
+      "bytes": 5288,
+      "sha256": "86dc297ecb35c9402259e42e7d39154bec4ac938e67eb00d2af1457a94a8757b"
+    },
+    "tests/test_muq_merge.py": {
+      "bytes": 5127,
+      "sha256": "dd6e7b35212130c4d99f43e2214011330cbe627f05345136da77979be2c91fe3"
+    },
+    "tests/test_muq_prepare.py": {
+      "bytes": 8472,
+      "sha256": "42a0449c28a96724cb4a67afebded7efd81066b16305fb3ccf182d8c08f06eeb"
+    },
+    "tests/test_muq_spectral.py": {
+      "bytes": 5676,
+      "sha256": "e314bc680226ef2ecf6617c88ea0fe65e5f2be0aad327d0215439cfcb51f4bec"
+    },
+    "tests/test_muq_tagcontrast.py": {
+      "bytes": 6540,
+      "sha256": "c4c843a1ff8dcbd5cc8e5caf752e95397b374cea586cf096ba169092fcf99461"
+    },
+    "tests/test_muq_train.py": {
+      "bytes": 5477,
+      "sha256": "7f2c72dec3e6ed3a5def56d502655023704bce861356796129b7263e3efb2841"
     },
     "tests/test_music_hybrid.py": {
       "bytes": 1469,
@@ -744,10 +872,14 @@
       "bytes": 2544,
       "sha256": "2b669049fc5b3ea35686c52ca7d1582ba096e5942f0ff750943ebc59abf49be6"
     },
+    "tests/test_release.py": {
+      "bytes": 860,
+      "sha256": "669ec0f1280a243e1698b19a45aa4ebda8734c1ed9e467cb77949eb3e78507d2"
+    },
     "tests/test_strategy.py": {
       "bytes": 3915,
       "sha256": "3927b135a17ac72331ef45e64fa12f456991e5201404c200bb4f2d04503de8c3"
     }
   },
-  "version": "3.0.0"
+  "version": "3.1.0"
 }
