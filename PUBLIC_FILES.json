@@ -13,28 +13,28 @@
       "sha256": "4ee55f2f4c42a79d73f34a540c59925b917e55501d33cc36ca8b7f7e962fe814"
     },
     "CHANGELOG.md": {
-      "bytes": 4277,
-      "sha256": "1f29004b307e6cb4db14002b867f6d24cc65c481aadaa80a782ca5f379bc2923"
+      "bytes": 4826,
+      "sha256": "d525452c2e7d64cb2550ed9f7b8601f8c3cb4112d92c8510aeb688622088efbe"
     },
     "LICENSE": {
       "bytes": 11358,
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
     },
     "NOTICE": {
-      "bytes": 2004,
-      "sha256": "f3e69b3a1f6b11a962b1bdb378ff14402642090fb0f3f90c0b5a0d9683fdec2d"
+      "bytes": 2164,
+      "sha256": "ca5b548472f15cc6c298bf57450c36fbb040826f8426f979f26b124649ef7c1d"
     },
     "README.md": {
-      "bytes": 3482,
-      "sha256": "3d947dc56d02348e0656b9f5fa1656c75b65ceec373db281341d64ece81ced82"
+      "bytes": 3019,
+      "sha256": "51a78b7ddfc2c33a6b7c9cc8622201ea5ca711cdb9e93c641cb907b25f05a5c0"
     },
     "README.ru.md": {
-      "bytes": 5424,
-      "sha256": "005c4c878ac85ffc9bf8e83309474073e243569b87f9ed387c66450e6dbb8071"
+      "bytes": 4407,
+      "sha256": "c63442806ab69289065d4ba31b56f9dc201192e1afe284405f67aef2aa568207"
     },
     "VERSION": {
       "bytes": 6,
-      "sha256": "b2f44d3b6e29f8b1b73ea4735f006affc4d198e1fd9c7d50e736159b1ef636c6"
+      "sha256": "33bdaf9e2d6bcbde2e4e613e865e403f8fe21fc621078d34c30b0bdc7f68d903"
     },
     "assets/model-improvement-lab.svg": {
       "bytes": 729,
@@ -132,6 +132,14 @@
       "bytes": 11668,
       "sha256": "217f4439df938e0033bf0b1a07fd637933b4ebac1e7d99bd07e37ff43c06e329"
     },
+    "docs/aria.md": {
+      "bytes": 3379,
+      "sha256": "b8b1dc2b39662db92f241c3bf103cbf76571ce2848d42fa2adb7bfcdf0add882"
+    },
+    "docs/aria.ru.md": {
+      "bytes": 5361,
+      "sha256": "ff0a66db10cc2d5e68e5b3d663e84164a7eb090ee9b6916489677eb7f3a97815"
+    },
     "docs/clap-sbs.md": {
       "bytes": 9268,
       "sha256": "7cf8b04ae29b6a9b198c146354ac854f887985844564e71d05a980bb38fb49e6"
@@ -158,11 +166,11 @@
     },
     "docs/guide.en.md": {
       "bytes": 17005,
-      "sha256": "dba6df29121390de04f60368e379c430ac841aa4b75cacd636a24d37f50dd5e0"
+      "sha256": "eae479d661b479007be2686a54603669b39b94fbf33a783d6ac09d5313e0617f"
     },
     "docs/guide.ru.md": {
       "bytes": 25137,
-      "sha256": "d9be4fb04bf2f6f45f549814ff3724068fa7af1af2644e3b016331bc942a3dae"
+      "sha256": "a37543754175def7d72783f20581cc225a0db26656d3d360da8ea64119a20556"
     },
     "docs/llm-experiments.en.md": {
       "bytes": 4623,
@@ -193,8 +201,8 @@
       "sha256": "35a8c9b2833913cc30c3f242e81ec06f2d0fee0844d58a5880a6f5d0505eb15a"
     },
     "docs/releases.md": {
-      "bytes": 2499,
-      "sha256": "6d5f2ad620c388fa08a81b90bf6e35312c8f8a520ee3eb4f368c9576fd1e22b9"
+      "bytes": 2627,
+      "sha256": "ae5d0053642f309bdb6936a07e8af2c16163385b0042280c3758523036c95066"
     },
     "examples/huggingface-datasets.json": {
       "bytes": 798,
@@ -227,6 +235,10 @@
     "patches/eagle3/specforge-whittle.patch": {
       "bytes": 16208,
       "sha256": "c740cccf3b4411542987cec9bc138aff9c6397a1e8f47bfa60ef2d740177201a"
+    },
+    "requirements-aria.txt": {
+      "bytes": 32,
+      "sha256": "c124e3bc6d3a8027d2daf777e3ad51e724d1083ecfc3e862162bcb04eaf46ee7"
     },
     "requirements-clap.txt": {
       "bytes": 99,
@@ -263,6 +275,10 @@
     "scripts/__init__.py": {
       "bytes": 84,
       "sha256": "a8700799e76c31fa68cd8ec1dd46779831c201b516ac09118505d2938c734b59"
+    },
+    "scripts/aria.py": {
+      "bytes": 8734,
+      "sha256": "32d3959c05500cf0eca5ab4eac1fc65bde7b9c099b27a09652d4c86390b4991c"
     },
     "scripts/band_routes.py": {
       "bytes": 6054,
@@ -449,8 +465,8 @@
       "sha256": "d855130a888fdc1bc0929df184ad5be6102b5f807fff1aba10c63e8f1a67a514"
     },
     "scripts/commands/music.py": {
-      "bytes": 4137,
-      "sha256": "4fca767bdd44fb65f01dbca79134aa518a131df219290bf5221ccd423c7b341e"
+      "bytes": 4706,
+      "sha256": "a76e79c70243013032ca5ba95ba4d9855fd1b79b65763729828518941febe18a"
     },
     "scripts/commands/preflight.py": {
       "bytes": 555,
@@ -772,6 +788,10 @@
       "bytes": 3018,
       "sha256": "6627b84b7bd3a1d7294dc14fb15b00753754bcf5b80a61040418f13f086a0178"
     },
+    "tests/test_aria.py": {
+      "bytes": 8206,
+      "sha256": "2e7fda5e75bc5affe57b48497d9dd77204469f6dc8530324e3a34af740d9aafb"
+    },
     "tests/test_benchmark_export.py": {
       "bytes": 4533,
       "sha256": "5068dbc37dadd83cd310c8cb1cd1fce5cdd1ff6f2c01a3f969c12658f3012c8d"
@@ -881,5 +901,5 @@
       "sha256": "3927b135a17ac72331ef45e64fa12f456991e5201404c200bb4f2d04503de8c3"
     }
   },
-  "version": "3.1.0"
+  "version": "3.2.0"
 }

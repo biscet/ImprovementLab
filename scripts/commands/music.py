@@ -1,4 +1,4 @@
-"""Train CLAP, MuQ text adapters, compact Routes models, retrieval heads or CLAP/MERT rank fusion on SBS."""
+"""Train SBS retrieval models, adapt MuQ, or export and verify Aria Lite."""
 
 import argparse
 import json
@@ -23,13 +23,27 @@ def main():
     clap.add_argument('--wait-for-gpu', type=int, metavar='FREE_MIB',
                       help='wait for the GPU UUID in CUDA_VISIBLE_DEVICES before training')
     clap.add_argument('--workers', type=int, default=4, help='CPU workers for preparation')
+    from scripts import aria
     from scripts.muq_command import add_parser
+    aria.add_parser(subparsers)
     add_parser(subparsers)
     compact = subparsers.add_parser('compact', help='train or evaluate a dual-vector Routes v2 music model')
     compact.add_argument('action', choices=('train', 'status', 'test'))
     compact.add_argument('--config', type=Path, required=True)
     compact.add_argument('--resume', action='store_true', help='resume an interrupted training run')
     args = parser.parse_args()
+    if args.command == 'aria':
+        try:
+            print(json.dumps(aria.execute(args), indent=2, allow_nan=False))
+        except FileExistsError:
+            parser.error("Choose a new output directory")
+        except OSError:
+            parser.error("Cannot read or write Aria files. Check directories and permissions.")
+        except (KeyError, TypeError, RuntimeError):
+            parser.error("Invalid Aria checkpoint or configuration")
+        except ValueError as error:
+            parser.error(str(error))
+        return
     if args.command == 'compact':
         try:
             from scripts.compact_train import execute

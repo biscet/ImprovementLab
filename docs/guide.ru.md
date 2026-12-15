@@ -1,4 +1,4 @@
-# Установка и запуск Model Improvement Lab 3.1.0
+# Установка и запуск Model Improvement Lab 3.2.0
 
 [English version](guide.en.md) | [Описание проекта](../README.ru.md)
 

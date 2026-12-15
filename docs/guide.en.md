@@ -1,4 +1,4 @@
-# Set up and use Model Improvement Lab 3.1.0
+# Set up and use Model Improvement Lab 3.2.0
 
 [Русская версия](guide.ru.md) | [Project overview](../README.md)
 

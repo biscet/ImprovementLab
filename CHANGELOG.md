@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.2.0 · 2026-12-15
+
+- Export a native Oboro Aria 1.1 Lite checkpoint from Full on CPU with `music aria export-lite`. The conversion preserves all 468 shared tensors, rewrites both configurations and verifies the result before saving.
+- Compare an existing Lite checkpoint to Full with `music aria verify-lite`. Both commands accept an optional SHA-256 for the source weights and print aggregate checksums.
+- Add English and Russian guides covering runtime requirements, optional MuQ description vectors and rebuilding indexes after conversion.
+
 ## 3.1.0 · 2026-12-15
 
 - Train a MuQ-MuLan caption adapter on frozen embeddings. Resume timed training, run ten validation-selected strategies, fit CPU presets, blend adapters, refine with tags and merge the selected projection.

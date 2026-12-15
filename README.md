@@ -5,18 +5,15 @@
 Model Improvement Lab is a command-line toolkit for fine-tuning audio, speech and vision
 models, training language model drafts and comparing them with a baseline.
 For music search, you can fine-tune CLAP, adapt the text encoder in MuQ,
-or index songs and passages with Routes v2.
+or index songs and passages with Routes v2. You can also build and verify
+Oboro Aria 1.1 Lite from a local Full checkpoint.
 
-## What's new in [v3.1.0](https://github.com/biscet/ImprovementLab/releases/tag/v3.1.0)
+## What's new in [v3.2.0](https://github.com/biscet/ImprovementLab/releases/tag/v3.2.0)
 
 | Task | What changed |
 | --- | --- |
-| [MuQ caption search](docs/muq-sbs.md) | Train, calibrate, blend and merge text adapters while keeping the audio embeddings fixed. Evaluate the selected adapter with [OboroLabs](https://github.com/OboroAI/OboroLabs). |
-| [Compact and Routes v2](docs/compact.md) | Fine-tune the semantic branch on local SBS inputs. Search songs and passages by text, audio or both with separate vectors for each. |
-| [CLAP on SBS](docs/clap-sbs.md) | Resume LoRA training, select checkpoints on validation and merge multiple similarity profiles into one model. |
-| [Music similarity](docs/music-retrieval.en.md) | Learn weights for one musical feature or combine CLAP and MERT rankings. |
-| [Model evaluation](docs/llm-experiments.en.md) | Compare token agreement, draft acceptance and speed on matched workloads. Export results for offline review. |
-| [Source checks](CHANGELOG.md) | Check for local settings, audio, embeddings and training artifacts before publishing. |
+| [Oboro Aria 1.1 Lite](docs/aria.md) | Build Lite from local Full weights on CPU. Repeated conversions of the same input produce identical weight files. |
+| [Checkpoint verification](docs/aria.md) | Compare configuration, metadata and all 468 retained tensors against Full. Optionally pin the input file by SHA-256. |
 
 ## Try it offline
 
@@ -35,6 +32,7 @@ Choose a new directory each time.
 
 | Task | Command after `python3 coach.py` |
 | --- | --- |
+| [Export Oboro Aria 1.1 Lite from Full and verify the weights](docs/aria.md) | `music aria` |
 | [Fine-tune CLAP on SBS, merge profiles and test retrieval](docs/clap-sbs.md) · [Config](configs/clap-sbs.example.json) | `music clap` |
 | [Train a MuQ text adapter for music search by description](docs/muq-sbs.md) | `music muq` |
 | [Fine-tune Routes v2 and index a local music library](docs/compact.md) · [Config](configs/compact.example.json) | `music compact` |

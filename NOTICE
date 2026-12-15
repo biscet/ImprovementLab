@@ -1,4 +1,4 @@
-Model Improvement Lab v3.1.0
+Model Improvement Lab v3.2.0
 
 The orchestration, training utilities and capture tools in this package are
 provided under Apache License 2.0. No target weights or draft weights are included.
@@ -34,3 +34,6 @@ Oboro prepared the SBS-Music-Training collection, splits and music retrieval
 training protocols. Model Improvement Lab implements the corresponding CPU
 trainers. Model and collection authors retain credit under their respective
 terms. Each SBS recording has its own source attribution.
+
+Oboro Aria 1.1 weights and runtime assets are supplied separately by Oboro.
+Refer to the model LICENSE, NOTICE and SOURCES.md for component credits and terms.

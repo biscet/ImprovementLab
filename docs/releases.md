@@ -7,6 +7,7 @@ the source code separately from models and datasets.
 
 | Version | Source |
 | --- | --- |
+| [3.2.0](https://github.com/biscet/ImprovementLab/releases/tag/v3.2.0) | Tag `v3.2.0` · [Changelog](../CHANGELOG.md) |
 | [3.1.0](https://github.com/biscet/ImprovementLab/releases/tag/v3.1.0) | Tag `v3.1.0` · [Changelog](../CHANGELOG.md) |
 | [3.0.0](https://github.com/biscet/ImprovementLab/tree/v3.0.0) | Tag `v3.0.0` |
 | 2.0.1, 2.0.0, 1.0.0 | Historical branches `v2.0.1`, `v2.0.0`, `v1.0.0` |
@@ -30,7 +31,7 @@ weights, datasets, indexes and training runs outside the release.
 
 Версии [Model Improvement Lab](https://github.com/biscet/ImprovementLab)
 относятся к исходному коду. У моделей и наборов данных свои версии.
-В таблице выше указаны теги выпусков 3.1.0 и 3.0.0 и ветки ранних версий.
+В таблице выше указаны теги выпусков 3.2.0, 3.1.0 и 3.0.0 и ветки ранних версий.
 
 Перед выпуском обновите `VERSION`, `NOTICE`, оба руководства и список изменений.
 Проверьте подготовленные к публикации файлы. Пересоберите `PUBLIC_FILES.json`
